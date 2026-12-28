@@ -9,7 +9,7 @@ Mod de terror para Minecraft 1.21.1 (NeoForge).
 | Arquivo | Versão | Onde colocar |
 |---|---|---|
 | [**herobrine-awakened.jar**](https://github.com/Lour3nco/herobrine-o-despertar/raw/main/herobrine-awakened.jar) (o mod) | 2.0.0-alpha.14 | pasta `mods` |
-| [**Herobrine-Olhos-Brancos.zip**](https://github.com/Lour3nco/herobrine-o-despertar/raw/main/Herobrine-Olhos-Brancos.zip) (a shader, opcional) | 1.0 | pasta `shaderpacks`, sem extrair |
+| [**Herobrine-Olhos-Brancos.zip**](https://github.com/Lour3nco/herobrine-o-despertar/raw/main/Herobrine-Olhos-Brancos.zip) (a shader, opcional) | 1.1 | pasta `shaderpacks`, sem extrair |
 
 ## Instalar o mod
 

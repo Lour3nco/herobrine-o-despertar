@@ -12,8 +12,8 @@ Ele dorme até alguém acender o totem. Depois disso observa, persegue, possui m
 
 | Arquivo | Versão | Onde colocar |
 |---|---|---|
-| [**herobrine-awakened.jar**](https://github.com/Lour3nco/herobrine-o-despertar/raw/main/herobrine-awakened.jar) (o mod) | 2.0.0-alpha.57 | pasta `mods` |
-| [**Herobrine-Olhos-Brancos.zip**](https://github.com/Lour3nco/herobrine-o-despertar/raw/main/Herobrine-Olhos-Brancos.zip) (a shader, opcional) | 1.4 | pasta `shaderpacks`, sem extrair |
+| [**herobrine-awakened.jar**](https://github.com/Lour3nco/herobrine-o-despertar/raw/main/herobrine-awakened.jar) (o mod) | 2.0.0-alpha.58 | pasta `mods` |
+| [**Herobrine-Olhos-Brancos.zip**](https://github.com/Lour3nco/herobrine-o-despertar/raw/main/Herobrine-Olhos-Brancos.zip) (a shader, opcional) | 1.5 | pasta `shaderpacks`, sem extrair |
 
 ## Instalar o mod
 
@@ -81,7 +81,8 @@ Para fazer Ele parar: modo Pacífico ou `/herobrine sleep`.
 
 - O portão na montanha, com salão do trono, cripta e sala de armas.
 - A fortaleza na água, com seis andares e cais.
-- Vilas muradas, vila porto, catedral, espadas gigantes e o Palácio Abandonado, um por mundo.
+- Vilas muradas e vila porto com 42 modelos de casa de enxaimel, todas mobiliadas por dentro; catedral, espadas gigantes e o Palácio Abandonado, um por mundo.
+- Vaga-lumes nas noites quentes, bafo no frio e corvos que largam as árvores quando Ele se aproxima.
 
 ![O portão na montanha e a fortaleza na água](imagens/obras-gigantes.jpg)
 
